@@ -8,7 +8,7 @@ author_profile: true
 
 ## Submitted and Under Review
 
-1.	**R. Fang**, Y. Xing, “Optimization-based invariant preservation in high-order discontinuous Galerkin discretizations for the generalized Korteweg-de Vries equation,” submitted to SIAM Journal on Scientific Computing, 2026, arXiv:2612.09886.
+1.	**R. Fang**, Y. Xing, “Optimization-based invariant preservation in high-order discontinuous Galerkin discretizations for the generalized Korteweg-de Vries equation,” submitted to SIAM Journal on Scientific Computing, 2026,[arXiv:2612.09886](https://arxiv.org/pdf/2612.09886)
 
 2. E. Carlson, **R. Fang**, and A. Pakzad, “Finite element nonlinear nudging for the Navier-Stokes equations,” 2026, [arXiv:2611.23036](https://arxiv.org/pdf/2611.23036).
   
